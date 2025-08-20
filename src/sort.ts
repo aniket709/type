@@ -8,7 +8,7 @@
 //  console.log(arr)
 
 
-const fruits = ["apple", "kiwi", "banana", "pear"];
+// const fruits = ["apple", "kiwi", "banana", "pear"];
 
 // fruits.sort((a:string,b:string):number=>{
 //     return  (b.length -a.length)
@@ -16,3 +16,9 @@ const fruits = ["apple", "kiwi", "banana", "pear"];
 
 // console.log(fruits)
 
+
+const even = [2,3,4,5,1];
+
+const ans= even.filter((x=>x%2==0))
+
+console.log(ans);
